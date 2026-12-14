@@ -1,137 +1,231 @@
 <!DOCTYPE html>
 <html lang="pt-br">
-
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mp - Barber</title>
+    <title>MP Barber · MP Barber</title>
+    <meta name="description" content="A primeira barbearia por assinatura da região. Agende seu horário ou assine o M.P. Club.">
+    <meta name="theme-color" content="#0d0c0c">
     <link rel="shortcut icon" href="img/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Ubuntu:wght@300;400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <nav id="top">
-        <div class="container space-between">
-            <div>
-                <div class="item-logo">
-                    <img class="img-logo" src="img/logo.png">
-                </div>
-            </div>
-            <div class="tel">
-                <div class="item">
-                    <ul>
-                        <li><a href="#sobre">Sobre</a></li>
-                        <li><a href="#agendar">Agendar</a></li>
-                        <li><a href="#assinar">Assinar</a></li>
-                        <li><a href="#contatos">Contatos</a></li>
-                    </ul>
-                </div>
-                <div class="item telzap">
-                    <a href="tel:+5511999905308"><i class="fa fa-phone"></i> (11)9 9990-5308</a>
-                    <a
-                        href="https://api.whatsapp.com/send?phone=5511999905308&text=Opa%2C%20estava%20no%20site%20de%20voc%C3%AAs...%20Quero%20agendar%20um%20hor%C3%A1rio!"><i
-                            class="fa fa-whatsapp"></i> (11)9 9990-5308</a>
-                </div>
-            </div>
-        </div>
-    </nav>
-    <header>
-        <div class="container header">
-            <div class="container itens-header">
-                <div class="img-mp-club">
-                    <img src="img/MP-club.jpg" alt="MP-Club">
-                </div>
-                <div class="row">
-                    <div class="polaroid">
-                        <img src="img/card-img.jpg" style="width:100%">
-                        <div>
-                            <p>📍A primeira Barbearia por assinatura da região.</p>
-                        </div>
-                    </div>
-                    <br>
-                    <div class="polaroid">
-                        <img src="img/img4.png" style="width:100%">
-                        <div>
-                            <p>🧔🏽‍♂️Mais de 300 membros elegantes.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <header class="nav" id="top">
+        <div class="wrap nav__inner">
+            <a href="#top" class="nav__brand" aria-label="MP Barber">
+                <img src="img/logo.png" alt="Logo MP Barber">
+                <span>MP <em>Barber</em></span>
+            </a>
+
+            <nav class="nav__links" id="menu" aria-label="Principal">
+                <a href="#sobre">Sobre</a>
+                <a href="#agendar">Agendar</a>
+                <a href="#assinar">Assinar</a>
+                <a href="#contatos">Contatos</a>
+            </nav>
+
+            <a class="btn btn--sm nav__cta" href="#">
+                <i class="fa fa-whatsapp"></i> Agendar
+            </a>
+
+            <button class="nav__toggle" aria-label="Abrir menu" aria-controls="menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
         </div>
     </header>
-    <section class="corpo">
-        <div id="sobre" class="corpo-itens">
-            <img class="img-left" src="img/img1.png">
-            <div class="paragrafo card">
-                <h2>Mp - Barber</h2>
-                <p>
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam voluptate quibusdam eligendi soluta
-                    consectetur at minus? Dolore earum accusantium odio sequi nemo similique, ab veritatis, excepturi
-                    nulla tenetur veniam dolorum?
-                </p>
-            </div>
-        </div>
-        <div id="agendar" class="corpo-itens">
-            <img class="img-right" src="img/img3.png">
-            <div class="paragrafo card">
-                <h2>Agendar</h2>
-                <p>
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam voluptate quibusdam eligendi soluta
-                    consectetur at minus? Dolore earum accusantium odio sequi nemo similique, ab veritatis, excepturi
-                    nulla tenetur veniam dolorum?
-                </p>
-                <div class="agendar">
-                    <a href="#">Agendar</a>
-                </div>
-            </div>
-        </div>
-        <div id="contatos" class="corpo-itens">
-            <img class="img-left" src="img/img2.png">
-            <div class="paragrafo card">
-                <h2>Contatos</h2>
-                <p>
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam voluptate quibusdam eligendi soluta
-                    consectetur at minus? Dolore earum accusantium odio sequi nemo similique, ab veritatis, excepturi
-                    nulla tenetur veniam dolorum?
-                </p>
-                <div class="contatos">
-                    <a href="https://api.whatsapp.com/send?phone=5511999905308&text=Opa%2C%20estava%20no%20site%20de%20voc%C3%AAs...%20Quero%20agendar%20um%20hor%C3%A1rio!"><i
-                        class="fa fa-whatsapp"></i> WhatsApp</a><a class="fa fa-instagram" href="https://www.instagram.com/barbeariamurilopaz/"> Instagram</a>
-                </div>
-            </div>
-        </div>
-        <div id="assinar" class="corpo-itens">
-            <img class="img-right" src="img/img2.png">
-            <div class="paragrafo card">
-                <h2>Assinar</h2>
-                <p>
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam voluptate quibusdam eligendi soluta
-                    consectetur at minus? Dolore earum accusantium odio sequi nemo similique, ab veritatis, excepturi
-                    nulla tenetur veniam dolorum?
-                </p>
-                <div class="assinar">
-                    <a href="http://pag.ae/7YpMnWiG9" class="">Barba</a><a class="" href="http://pag.ae/7Yoz9aK63">Corte</a><a class="" href="http://pag.ae/7YpMox94o">Combo</a>
-                </div>
-            </div>
-        </div>
-    </section>
-    <footer class="footer">
-        <nav id="bottom">
-            <div class="container space-between">
-                <div class="crd">
-                    Mp - Barber | Você sempre na sua melhor versão.
-                </div>
-                <div class="tel">
-                    <div class="item"><a href="tel:+5511999905308"><i class="fa fa-phone"></i> (11)9 9990-5308</a></div>
-                    <div class="item"><a
-                            href="https://api.whatsapp.com/send?phone=5511999905308&text=Opa%2C%20estava%20no%20site%20de%20voc%C3%AAs...%20Quero%20agendar%20um%20hor%C3%A1rio!"><i
-                                class="fa fa-whatsapp"></i> (11)9 9990-5308</a></div>
-                </div>
-            </div>
-        </nav>
-    </footer>
-</body>
 
+    <main>
+        <!-- HERO -->
+        <section class="hero">
+            <div class="wrap hero__inner">
+                <div class="hero__text">
+                    <span class="eyebrow">MP Barber</span>
+                    <h1>Você sempre na sua <em>melhor versão.</em></h1>
+                    <p>A primeira barbearia por assinatura da região. Corte e barba sempre que quiser, com atendimento de quem leva a imagem pessoal a sério.</p>
+                    <div class="hero__actions">
+                        <a class="btn" href="#assinar">Conhecer o M.P. Club</a>
+                        <a class="btn btn--ghost" href="#agendar">Agendar horário</a>
+                    </div>
+                    <ul class="stats">
+                        <li><strong>300+</strong><span>membros elegantes</span></li>
+                        <li><strong>1ª</strong><span>por assinatura da região</span></li>
+                    </ul>
+                </div>
+
+                <div class="hero__visual">
+                    <figure class="poster">
+                        <img src="img/MP-club.jpg" alt="M.P. Club — um clube para homens que priorizam a imagem pessoal">
+                    </figure>
+                    <figure class="polaroid polaroid--a">
+                        <img src="img/card-img.jpg" alt="Bancada com máquinas e acessórios">
+                        <figcaption>📍 A primeira barbearia por assinatura da região.</figcaption>
+                    </figure>
+                    <figure class="polaroid polaroid--b">
+                        <img src="img/img4.png" alt="Tesouras penduradas">
+                        <figcaption>🧔🏽‍♂️ Mais de 300 membros elegantes.</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <div class="ticker" aria-hidden="true">
+            <div class="ticker__track">
+                <span>Corte</span><span>Barba</span><span>Combo</span><span>M.P. Club</span><span>Estilo</span>
+                <span>Corte</span><span>Barba</span><span>Combo</span><span>M.P. Club</span><span>Estilo</span>
+                <span>Corte</span><span>Barba</span><span>Combo</span><span>M.P. Club</span><span>Estilo</span>
+            </div>
+        </div>
+
+        <!-- SOBRE -->
+        <section id="sobre" class="section">
+            <div class="wrap split reveal">
+                <div class="split__media">
+                    <img src="img/img1.png" alt="Barbeiro aparando barba com tesoura" loading="lazy">
+                </div>
+                <div class="split__text">
+                    <span class="eyebrow">Sobre</span>
+                    <h2>Mais que um corte, um cuidado constante</h2>
+                    <p>A MP Barber nasceu para quem entende que boa aparência não é luxo, é rotina. Aqui o atendimento é feito com calma, técnica e atenção aos detalhes, do degradê à barba bem desenhada.</p>
+                    <p>Fomos a primeira barbearia por assinatura da região. Com o M.P. Club, você mantém o visual em dia sem pensar em preço a cada visita, e já são mais de 300 membros que fazem parte do clube.</p>
+                    <ul class="chips">
+                        <li><i class="fa fa-check"></i> Atendimento com hora marcada</li>
+                        <li><i class="fa fa-check"></i> Ambiente clássico e confortável</li>
+                        <li><i class="fa fa-check"></i> Assinatura simples, sem burocracia</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- AGENDAR -->
+        <section id="agendar" class="section section--alt">
+            <div class="wrap split split--reverse reveal">
+                <div class="split__media">
+                    <img src="img/img3.png" alt="Cadeira de barbeiro clássica" loading="lazy">
+                </div>
+                <div class="split__text">
+                    <span class="eyebrow">Agendar</span>
+                    <h2>Seu horário em poucos toques</h2>
+                    <p>Sem fila e sem espera: é só chamar a gente no WhatsApp e combinar o melhor momento para você.</p>
+                    <ol class="steps">
+                        <li><b>1</b><div><strong>Chame no WhatsApp</strong><span>Toque no botão e a mensagem já vai pronta.</span></div></li>
+                        <li><b>2</b><div><strong>Escolha dia e horário</strong><span>Vemos juntos o que encaixa na sua agenda.</span></div></li>
+                        <li><b>3</b><div><strong>Chegue e relaxe</strong><span>Seu lugar na cadeira estará reservado.</span></div></li>
+                    </ol>
+                    <a class="btn" href="#">
+                        <i class="fa fa-whatsapp"></i> Agendar pelo WhatsApp
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ASSINAR -->
+        <section id="assinar" class="section">
+            <div class="wrap reveal">
+                <div class="section__head">
+                    <span class="eyebrow">Assinar</span>
+                    <h2>Um clube para homens que priorizam a imagem pessoal</h2>
+                    <p>Cortar o cabelo e aparar a barba sempre que quiser. Escolha o plano que combina com o seu estilo e assine online, de forma rápida e segura.</p>
+                </div>
+
+                <div class="plans">
+                    <article class="plan">
+                        <i class="fa fa-scissors plan__icon"></i>
+                        <h3>Barba</h3>
+                        <p>Para quem quer a barba sempre desenhada e alinhada, sem esperar ficar desleixada.</p>
+                        <a class="btn btn--block" href="#">Assinar Barba</a>
+                    </article>
+                    <article class="plan plan--featured">
+                        <span class="plan__tag">Mais completo</span>
+                        <i class="fa fa-star plan__icon"></i>
+                        <h3>Combo</h3>
+                        <p>Corte e barba no mesmo plano. O visual completo, sempre em dia, com a melhor experiência do clube.</p>
+                        <a class="btn btn--block" href="#">Assinar Combo</a>
+                    </article>
+                    <article class="plan">
+                        <i class="fa fa-user plan__icon"></i>
+                        <h3>Corte</h3>
+                        <p>Para manter o cabelo no ponto, no estilo que você gosta, toda vez que precisar.</p>
+                        <a class="btn btn--block" href="#">Assinar Corte</a>
+                    </article>
+                </div>
+
+                <div class="faq">
+                    <details>
+                        <summary>Como funciona o M.P. Club?</summary>
+                        <p>É uma assinatura para quem quer manter o visual em dia. Você escolhe o plano, assina pelo link de pagamento e passa a aproveitar os benefícios exclusivos de membro.</p>
+                    </details>
+                    <details>
+                        <summary>Como faço para assinar?</summary>
+                        <p>Basta tocar no botão do plano escolhido, concluir o pagamento e avisar a gente pelo WhatsApp. Se tiver qualquer dúvida, é só chamar.</p>
+                    </details>
+                    <details>
+                        <summary>Preciso agendar mesmo sendo assinante?</summary>
+                        <p>Sim, o agendamento garante o seu horário e evita espera. É só falar com a gente pelo WhatsApp.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTATOS -->
+        <section id="contatos" class="section section--alt">
+            <div class="wrap split reveal">
+                <div class="split__media">
+                    <img src="img/img2.png" alt="Pincel de barba, navalha e tesouras" loading="lazy">
+                </div>
+                <div class="split__text">
+                    <span class="eyebrow">Contatos</span>
+                    <h2>Vamos conversar?</h2>
+                    <p>Quer agendar, tirar dúvidas sobre os planos ou conhecer o M.P. Club? Fale com a gente pelo canal que for mais prático para você. Respondemos o quanto antes.</p>
+                    <ul class="contact-list">
+                        <li><a href="#"><i class="fa fa-phone"></i> (00) 00000-0000</a></li>
+                        <li><a href="#"><i class="fa fa-whatsapp"></i> WhatsApp</a></li>
+                        <li><a href="#"><i class="fa fa-instagram"></i> @suabarbearia</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="wrap footer__inner">
+            <div class="footer__brand">
+                <img src="img/logo.png" alt="">
+                <p>MP Barber | Você sempre na sua melhor versão.</p>
+            </div>
+            <div class="footer__links">
+                <a href="#"><i class="fa fa-phone"></i> (00) 00000-0000</a>
+                <a href="#"><i class="fa fa-whatsapp"></i> WhatsApp</a>
+                <a href="#"><i class="fa fa-instagram"></i> Instagram</a>
+            </div>
+        </div>
+    </footer>
+
+    <a class="fab" aria-label="Chamar no WhatsApp" href="#"><i class="fa fa-whatsapp"></i></a>
+
+    <nav class="dock" aria-label="Ações rápidas">
+        <a href="#"><i class="fa fa-phone"></i> Ligar</a>
+        <a class="dock__main" href="#"><i class="fa fa-whatsapp"></i> Agendar</a>
+    </nav>
+
+    <script>
+        const toggle = document.querySelector('.nav__toggle');
+        const nav = document.querySelector('.nav');
+        toggle.addEventListener('click', () => {
+            const open = nav.classList.toggle('is-open');
+            toggle.setAttribute('aria-expanded', open);
+        });
+        document.querySelectorAll('.nav__links a').forEach(a =>
+            a.addEventListener('click', () => { nav.classList.remove('is-open'); toggle.setAttribute('aria-expanded', false); }));
+
+        const io = new IntersectionObserver((entries) => {
+            entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); } });
+        }, { threshold: 0.15 });
+        document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+    </script>
+</body>
 </html>
